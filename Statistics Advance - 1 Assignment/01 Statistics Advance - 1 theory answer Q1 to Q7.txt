@@ -1,0 +1,52 @@
+Q1. Explain the properties of the F-distribution?
+Answer:
+The F-distribution is a continuous distribution that always takes positive values because it is based on a ratio of variances. 
+Its shape is usually right-skewed, meaning it has a longer tail on the right side.
+The exact shape depends on two degrees of freedom: one for the numerator and one for the denominator. 
+When the degrees of freedom increase, the distribution becomes smoother and less skewed. 
+The F-distribution is mainly used in hypothesis testing situations where we compare variances or test models, such as in ANOVA.
+
+Q2. In which types of statistical tests is the F-distribution used, and why is it appropriate for these tests?
+Answer:
+The F-distribution is mostly used in ANOVA (Analysis of Variance), F-tests for comparing two population variances, and in 
+regression analysis for testing the overall significance of the model. 
+It is appropriate for these tests because they involve comparing two or more variances. 
+The F-distribution describes how the ratio of two variances behaves under normality assumptions, making it suitable for these tests.
+
+Q3. What are the key assumptions required for conducting an F-test to compare the variances of two populations?
+Answer:
+The main assumptions are: 
+(1) both populations are normally distributed, 
+(2) the samples are independent, 
+(3) the data is continuous, and 
+(4) the sampling is random. If these assumptions are not met, the F-test may give unreliable or misleading results.
+
+Q4. What is the purpose of ANOVA, and how does it differ from a t-test?
+Answer:
+ANOVA is used to determine whether there are significant differences between the means of three or more groups. 
+It works by comparing variation between groups to variation within groups. 
+A t-test only compares two groups. Using multiple t-tests instead of ANOVA increases the chance of errors, 
+while ANOVA performs one overall test that is more reliable when dealing with many groups.
+
+Q5. Explain when and why you would use a one-way ANOVA instead of multiple t-tests when comparing more than two groups?
+Answer:
+One-way ANOVA is used when comparing the means of three or more independent groups. Multiple t-tests are not recommended 
+because each test adds to the risk of false results (Type-I error). ANOVA avoids this by providing one overall test that 
+checks if at least one group mean is different from the others, making the results more accurate and easier to interpret.
+
+Q6. Explain how variance is partitioned in ANOVA into between-group variance and within-group variance. 
+How does this partitioning contribute to the calculation of the F-statistic?
+Answer:
+In ANOVA, total variance is divided into between-group variance and within-group variance. Between-group variance measures 
+how different the group means are from the overall mean, representing the effect of the treatment or grouping. Within-group 
+variance measures how different individual values are from their own group mean, representing natural variation. 
+The F-statistic is calculated by dividing between-group variance by within-group variance. A larger F value suggests that the 
+groups differ significantly.
+
+Q7. Compare the classical (frequentist) approach to ANOVA with the Bayesian approach. 
+What are the key differences in terms of how they handle uncertainty, parameter estimation, and hypothesis testing?
+Answer:
+Classical ANOVA treats parameters as fixed but unknown values and uses p-values and F-statistics to make decisions. 
+Bayesian ANOVA treats parameters as random and uses prior information along with data to create a posterior distribution. 
+Classical ANOVA gives a yes/no decision about hypotheses, while Bayesian ANOVA provides probability-based evidence, which can 
+offer a more detailed understanding of uncertainty.
